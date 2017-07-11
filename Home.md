@@ -1,5 +1,5 @@
 Welcome to the Hello-World wiki!
-# First attempt to create wiki
+# CMS Guides Page
 List of guides:
 # R2.1
 
