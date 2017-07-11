@@ -1,7 +1,7 @@
 Welcome to the Hello-World wiki!
 # First attempt to create wiki
 List of guides:
-#R2.1# 
+#R2.1
 
 **Ops Guide**
 * Ops Guide type 1
@@ -12,7 +12,7 @@ List of guides:
 * DG type 1
 * DG type 2
 
-#R2.1.2# 
+#R2.1.2
 
 **Ops Guide**
 * Ops Guide type 4
